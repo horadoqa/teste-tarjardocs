@@ -19,6 +19,34 @@ Você pode usar o TarjaDoc diretamente com um PDF do seu computador. Para quem t
 
 Abra o TarjaDoc, clique em Selecionar arquivo, escolha um PDF e depois clique em Analisar documento. Confira as sugestões, marque as áreas adicionais que precisam de proteção e clique em Exportar PDF para salvar a versão tarjada.
 
+✓ CPF
+✓ E-mail
+✓ Telefone
+✓ RG
+✓ Nascimento
+✓ Nome
+✓ Endereço
+✓ Nome em narrativa
+✓ CEP
+✓ CNPJ
+✓ Chave PIX aleatória
+✓ Agência bancária
+✓ Conta bancária
+✓ CNH
+✓ Placa
+✓ Chassi
+✓ Registro profissional
+✓ Matrícula
+✓ Identificador de registro
+✓ Código de registro/documento
+✓ Estado civil
+✓ Nacionalidade / naturalidade
+✓ Bairro / cidade / UF
+✓ Município / Cidade
+✓ Instituição financeira
+✓ Outras datas
+✓ Valor financeiro
+
 > Youtube: https://www.youtube.com/watch?v=NTIwu7K697U&t
 
 > Instalar: https://chromewebstore.google.com/detail/tarjadoc-anonimizador-lgp/kfeefkhfccmjackcfmakpjpjdhcenkcl?hl=pt-br
